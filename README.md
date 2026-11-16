@@ -43,10 +43,11 @@ const me = new SoftwareEngineer();
 me.sayHi();
 ````
 
-## GitHub
+## GitHub & Developer Profiles
 
-* ⭐ [GitHub Profile](https://github.com/EnzoVezzaro) — My open-source work, experiments, and contributions.
-* 📦 [Repositories](https://github.com/EnzoVezzaro?tab=repositories) — The full collection of my public projects.
+- ⭐ **[GitHub Profile](https://github.com/EnzoVezzaro)** — Open-source contributions, experiments, and projects focused on AI agents, developer tools, and software engineering.
+- 📦 **[GitHub Repositories](https://github.com/EnzoVezzaro?tab=repositories)** — Explore my public repositories, from agentic coding infrastructure to experimental applications and developer tooling.
+- 🎓 **[Google Skills Profile](https://www.skills.google/public_profiles/e69760c5-932e-4f04-a3e2-b0fcc5fa370b)** — Explore my Google Skills learning profile, technical training, and credentials.
 
 ---
 
