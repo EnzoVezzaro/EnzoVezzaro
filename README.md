@@ -152,6 +152,8 @@ An open-source CLI and agent skill for designing, validating, and building multi
 
 ### Games & Interactive Software
 
+* 🇩🇴 **Quisqueya · 1492–2026** — A bilingual historical platformer with 25 chapters and an interactive museum about the island and the Dominican Republic. [Play in your browser](https://enzovezzaro.github.io/Quisqueya/) · [Source code](https://github.com/EnzoVezzaro/Quisqueya)
+
 * 🏀 [ABA Arena](https://github.com/EnzoVezzaro/aba-arena) — ACC Battle Arena. Side-by-side agent benchmarks (ACC vs no-ACC).
 * 🎮 [AI Game Arena](https://github.com/EnzoVezzaro/ai-game-arena) — AI Game Arena is a plugin-driven platform where artificial intelligence agents compete, cooperate, communicate, and evolve inside programmable worlds called Battles.
 * 🎵 [AI Suno vs Song](https://github.com/EnzoVezzaro/AI-Suno-vs-Song) — A game where you guess whether a song was made by a human or AI.
